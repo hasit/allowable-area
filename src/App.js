@@ -44,9 +44,10 @@ class App extends Component {
 
   handleUpdateFI = data => {
     this.setState ({fi: data});
+    kjsdkljfkljsdf
   };
 
-  render () {
+  render () 
     return (
       <Container style={{marginTop: '1em', marginBottom: '1em'}}>
         <Heading />
